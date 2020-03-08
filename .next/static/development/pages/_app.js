@@ -66311,7 +66311,7 @@ var MyApp = /*#__PURE__*/function (_App) {
       var _this$props = this.props,
           Component = _this$props.Component,
           pageProps = _this$props.pageProps;
-      return __jsx(react__WEBPACK_IMPORTED_MODULE_5___default.a.Fragment, null, __jsx(next_head__WEBPACK_IMPORTED_MODULE_7___default.a, null, __jsx("title", null, "Sample App"), __jsx("meta", {
+      return __jsx(react__WEBPACK_IMPORTED_MODULE_5___default.a.Fragment, null, __jsx(next_head__WEBPACK_IMPORTED_MODULE_7___default.a, null, __jsx("title", null, "Shopify App"), __jsx("meta", {
         charSet: "utf-8"
       })), __jsx(_shopify_polaris__WEBPACK_IMPORTED_MODULE_8__["AppProvider"], {
         i18n: _shopify_polaris_locales_en_json__WEBPACK_IMPORTED_MODULE_10__
